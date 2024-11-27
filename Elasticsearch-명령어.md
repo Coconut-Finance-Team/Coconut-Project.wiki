@@ -25,5 +25,4 @@ curl -X GET 'http://localhost:9200/stocks/_search' \
 `curl -X GET "http://localhost:9200/_cluster/health?pretty"`
 
 ### **Elasticsearch에 설정된 인덱스와 데이터**
-`curl -X GET "http://localhost:9200/stocks/_mapping?pretty"`,
 `curl -X GET "http://localhost:9200/stocks/_settings?pretty"`
